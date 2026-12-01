@@ -1,7 +1,11 @@
 # Service Operations Command Center
 
+<div align="center">
+
 [![CI](https://github.com/alianisreyesr/service-operations-command-center/actions/workflows/ci.yml/badge.svg)](https://github.com/alianisreyesr/service-operations-command-center/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/service-operations-command-center/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/service-operations-command-center/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/badge/Release-v0.1.0-2E7D32?style=flat-square)](https://github.com/alianisreyesr/service-operations-command-center/releases/tag/v0.1.0)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat-square&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/service-operations-command-center/)
 ![FastAPI](https://img.shields.io/badge/FastAPI-service-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
@@ -10,9 +14,11 @@
 
 **Backend Engineering · SaaS Operations · SLA Management · API Design**
 
-A service operations API (synthetic data) for incident intake, prioritization, ownership, lifecycle control, and SLA visibility.
+*A service operations API (synthetic data) for incident intake, prioritization, ownership, lifecycle control, and SLA visibility.*
 
-[API demo](#quick-start) · [Case study](docs/CASE_STUDY.md) · [Architecture](docs/ARCHITECTURE.md) · [Source](https://github.com/alianisreyesr/service-operations-command-center)
+[**Live Demo**](https://alianisreyesr.github.io/service-operations-command-center/) · [Preview](#portfolio-preview) · [API quick start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [Architecture](docs/ARCHITECTURE.md)
+
+</div>
 
 > **Data boundary:** The bundled organizations, users, and incidents are fictional. The application is a portfolio prototype, not a production ticketing or emergency-response system.
 
